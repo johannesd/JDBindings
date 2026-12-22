@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "JDBindings"
-  s.version      = "0.1.1"
+  s.version      = "0.1.2"
   s.summary      = "Class extensions for NSObject for easier KVO and bindings."
   s.description  = <<-DESC
                    Class extensions for NSObject for easier KVO and bindings.
@@ -16,7 +16,7 @@ Pod::Spec.new do |s|
     LICENSE
   }
   s.author       = { "Johannes Doerr" => "mail@johannesdoerr.de" }
-  s.source       = { :git => "https://github.com/johannesd/JDBindings.git", :tag => "0.1.1" }
+  s.source       = { :git => "https://github.com/johannesd/JDBindings.git", :tag => "0.1.2" }
   s.platform     = :ios, '8.0'
   s.source_files  = '*.{h,m}'
   s.exclude_files = 'Classes/Exclude'
